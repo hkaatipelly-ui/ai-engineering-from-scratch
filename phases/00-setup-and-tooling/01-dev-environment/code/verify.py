@@ -1,4 +1,4 @@
-"""Route-aware environment preflight for AI Engineering from Scratch.
+print("Experiment branch: new optimizer test")"""Route-aware environment preflight for AI Engineering from Scratch.
 
 Lesson: phases/00-setup-and-tooling/01-dev-environment/docs/en.md
 Run this file from the repository root before starting a learning route.
